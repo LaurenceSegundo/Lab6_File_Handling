@@ -1,0 +1,12 @@
+PYTHON FILE-HANDLING PROCESSING REPORT
+-------------------------------------
+Last Name: Segundo
+Student ID: TUPM-26-1220
+Seed Digit: 0
+ID Sum: 13
+Verification Value: 91
+Dataset Sample Size: 63
+Valid Records: 63
+Average Global Active Power: 4.118
+JSON File: Segundo_TUPM-26-1220_record.json
+Backup File: Segundo_TUPM-26-1220_record.csv

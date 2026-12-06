@@ -1,0 +1,5 @@
+Student: Segundo
+Student ID: TUPM-26-1220
+Seed digit: 0
+ID Sum: 13
+Verification value: 91
